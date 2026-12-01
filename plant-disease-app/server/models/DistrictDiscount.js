@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import { MAHARASHTRA_DISTRICTS } from '../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../utils/maharashtraDistricts.js';
 
 const districtDiscountSchema = new mongoose.Schema(
   {

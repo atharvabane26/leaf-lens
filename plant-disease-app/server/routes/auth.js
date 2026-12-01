@@ -3,7 +3,7 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { env } from 'node:process';
 import User from '../models/User.js';
-import { MAHARASHTRA_DISTRICTS } from '../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../utils/maharashtraDistricts.js';
 
 const router = express.Router();
 

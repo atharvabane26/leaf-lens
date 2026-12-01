@@ -4,7 +4,7 @@ import Order from '../models/Order.js';
 import { protect } from '../middleware/auth.js';
 import upload from '../middleware/upload.js';
 import { uploadImage } from '../utils/cloudinaryUpload.js';
-import { MAHARASHTRA_DISTRICTS } from '../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../utils/maharashtraDistricts.js';
 
 const router = express.Router();
 

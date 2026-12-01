@@ -1,7 +1,7 @@
 import express from 'express';
 import DistrictDiscount from '../models/DistrictDiscount.js';
 import { protect, adminOnly } from '../middleware/auth.js';
-import { MAHARASHTRA_DISTRICTS } from '../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../utils/maharashtraDistricts.js';
 
 const router = express.Router();
 

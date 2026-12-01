@@ -6,7 +6,7 @@ import {
   getMyOrders,
 } from '../services/api';
 import './Profile.css';
-import { MAHARASHTRA_DISTRICTS } from '../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../data/maharashtraDistricts.js';
 
 function Profile() {
   const fileInput = useRef(null);

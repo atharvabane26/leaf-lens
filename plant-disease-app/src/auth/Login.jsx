@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { loginUser, registerUser } from '../services/api';
 import './Login.css';
 import lensLogo from '../assets/lens-logo.png';
-import { MAHARASHTRA_DISTRICTS } from '../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../data/maharashtraDistricts.js';
 
 function Login({ onLogin }) {
   const [role, setRole] = useState('user');

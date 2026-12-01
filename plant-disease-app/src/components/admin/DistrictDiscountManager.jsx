@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { createDistrictDiscount, deleteDistrictDiscount, getDistrictDiscounts } from '../../services/api';
-import { MAHARASHTRA_DISTRICTS } from '../../../shared/maharashtraDistricts.js';
+import { MAHARASHTRA_DISTRICTS } from '../../data/maharashtraDistricts.js';
 import './DistrictDiscountManager.css';
 
 function DistrictDiscountManager() {
